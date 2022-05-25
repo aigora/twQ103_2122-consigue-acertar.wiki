@@ -87,11 +87,14 @@ Cada prueba consta de 2 o 3 mini juegos bastante fáciles y algunos relativos a 
 
 
 Las funciones utilizadas son tres: 
-1. La primera para introducir al usuario la historia, y contarle como se ha hallado el cuerpo y que debe hacer para descubrir al asesino `void historia(void);`.
-2. La segunda para introducir el piedra, papel o tijera, y así realizar un mini juego de una forma distinta a los anteriores `int piedrapapeltijera(char c1[], char c2[])`.
-3. La tercera es para pedirla al usuario la prueba final, en la cual se le pide formar la palabra clave para descubrir al asesino con las letras obtenidas tras superar todas las pruebas `int textoUltiPreg()`.
+- La primera para introducir al usuario la historia, y contarle como se ha hallado el cuerpo y que debe hacer para descubrir al asesino `void historia(void);`.
+- La segunda para introducir el piedra, papel o tijera, y así realizar un mini juego de una forma distinta a los anteriores `int piedrapapeltijera(char c1[], char c2[])`.
+- La tercera es para pedirla al usuario la prueba final, en la cual se le pide formar la palabra clave para descubrir al asesino con las letras obtenidas tras superar todas las pruebas `int textoUltiPreg()`.
 
 
 Los ficheros utilizados son para guardar al usuario cuando se registra la primera vez, para así guardar su nombre de usuario y contraseña para cuando quiera volver a jugar poder usar su propio usuario, utilizamos mas ficheros para guardar las soluciones a todos los mini juegos utilizados, es decir, las respuestas del trivial, de las adivinanzas, de la sopa de letras..., para comparar si la respuesta pedida al usuario es igual que la respuesta correcta, la cual se encuentra en el fichero, para compararlas utilizamos la función `strcmp`. 
 
 
+
+**Diagrama de flujo**
+Parte de Elena

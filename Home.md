@@ -82,6 +82,16 @@ Ejemplo de if-else:
 
 
 
+El programa diseñado para este Escape Room es fácil de utilizar, empezamos pidiendo al usuario que se registre si es la primera vez que juega para guardar sus datos, o pidiendo que introduzca su usuario y contraseña si ya ha jugado alguna vez y quiere seguir jugando con su propio usuario. Una vez hecho esto, se introduce al usuario en la historia para que pueda resolver el crimen. En cuanto se introduce al usuario a la historia empieza la investigación y empiezan las pruebas.
+Cada prueba consta de 2 o 3 mini juegos bastante fáciles y algunos relativos a la Informática y a la Química, algunos mini juegos de los que se incluyen en el Escape Room son una sopa de letras, un trivial, averiguar el código... y un montón de pruebas mas para conseguir averiguar quien es el asesino. Con cada prueba que completes obtendrás una letra, y cunado completes todas las pruebas podrás formar una palabra con todas las otras obtenidas que te ayudará a averiguar quien es el asesino de la oficina.
 
+
+Las funciones utilizadas son tres: 
+1. La primera para introducir al usuario la historia, y contarle como se ha hallado el cuerpo y que debe hacer para descubrir al asesino `void historia(void);`.
+2. La segunda para introducir el piedra, papel o tijera, y así realizar un mini juego de una forma distinta a los anteriores `int piedrapapeltijera(char c1[], char c2[])`.
+3. La tercera es para pedirla al usuario la prueba final, en la cual se le pide formar la palabra clave para descubrir al asesino con las letras obtenidas tras superar todas las pruebas `int textoUltiPreg()`.
+
+
+Los ficheros utilizados son para guardar al usuario cuando se registra la primera vez, para así guardar su nombre de usuario y contraseña para cuando quiera volver a jugar poder usar su propio usuario, utilizamos mas ficheros para guardar las soluciones a todos los mini juegos utilizados, es decir, las respuestas del trivial, de las adivinanzas, de la sopa de letras..., para comparar si la respuesta pedida al usuario es igual que la respuesta correcta, la cual se encuentra en el fichero, para compararlas utilizamos la función `strcmp`. 
 
 

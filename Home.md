@@ -88,7 +88,8 @@ Cada prueba consta de 2 o 3 mini juegos bastante fáciles y algunos relativos a 
 
 Las funciones utilizadas son tres: 
 - La primera para introducir al usuario la historia, y contarle como se ha hallado el cuerpo y que debe hacer para descubrir al asesino `void historia(void);`.
-- La segunda para introducir el piedra, papel o tijera, y así realizar un mini juego de una forma distinta a los anteriores `int piedrapapeltijera(char c1[], char c2[])`.
+- La segunda para introducir el piedra, papel o tijera, y así realizar un mini juego de una forma distinta a los anteriores 
+`int piedrapapeltijera(char c1[], char c2[])`.
 - La tercera es para pedirla al usuario la prueba final, en la cual se le pide formar la palabra clave para descubrir al asesino con las letras obtenidas tras superar todas las pruebas `int textoUltiPreg()`.
 
 

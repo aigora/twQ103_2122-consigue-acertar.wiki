@@ -98,4 +98,4 @@ Los ficheros utilizados son para guardar al usuario cuando se registra la primer
 
 
 **Diagrama de flujo**
-![](https://github.com/aigora/twQ103_2122-consigue-acertar/blob/master/Images/diagrama%20de%20flujo.pdf)
+![](https://github.com/aigora/twQ103_2122-consigue-acertar/blob/master/Images/diagrama%20de%20flujo.jpg)
